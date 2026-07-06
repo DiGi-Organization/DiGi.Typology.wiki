@@ -2,6 +2,8 @@
 
 Structural typologies, building classifications, and functional archetype attributes for simulation setups.
 
+* **Target Framework:** `netstandard2.0`
+
 ### 🔗 Dependencies
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 
