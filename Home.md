@@ -1,5 +1,3 @@
-# DiGi.Typology Wiki
-
 Structural typologies, building classifications, and functional archetype attributes for simulation setups.
 
 * **Target Framework:** `netstandard2.0`
